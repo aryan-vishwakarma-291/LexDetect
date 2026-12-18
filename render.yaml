@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: lexdetect-legal-doc-detector
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: FLASK_DEBUG
+        value: "false"
+      - key: TESSERACT_CMD
+        value: /usr/bin/tesseract
+      - key: DB_PATH
+        value: /tmp/lexdetect/predictions.db
+      - key: UPLOAD_FOLDER
+        value: /tmp/lexdetect/uploads
+      - key: REPORTS_FOLDER
+        value: /tmp/lexdetect/reports

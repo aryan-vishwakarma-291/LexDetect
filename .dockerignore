@@ -1,0 +1,47 @@
+# Git and virtual environments
+.git/
+.gitignore
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime data, local uploads, generated reports, and SQLite DB
+uploads/
+reports/
+predictions.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+
+# Datasets, backups, training/evaluation scripts, and notebooks
+dataset/
+
+# Non-runtime experimental model files (preserve the 4 required artifacts)
+model/candidates/
+model/legal_subtype_model.pkl
+model/legal_subtype_label_encoder.pkl
+model/legal_subtype_metadata.json
+model/legal_subtype_comparison.json
+model/legal_subtype_metadata_6class.json
+
+# Editor, OS, logs, and secret files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+.env
+.env.*
+*.log
+*.pem
+*.key
+README.md

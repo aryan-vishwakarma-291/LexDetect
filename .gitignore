@@ -1,2 +1,49 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Temporary uploaded files and generated PDF reports
+uploads/*
+reports/*
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and SQLite database & temporary journal files
+*.log
+predictions.db
+*.sqlite3
+*.sqlite
+*.db-journal
+*.db-wal
+
+# Non-runtime experimental models, candidate models, and dataset backups
+model/candidates/
+model/legal_subtype_model.pkl
+model/legal_subtype_label_encoder.pkl
+model/legal_subtype_metadata.json
+model/legal_subtype_comparison.json
+dataset/backups/
+
+# Node / helper ignores preserved from remote
 config.bat
-node_modules
+node_modules/
